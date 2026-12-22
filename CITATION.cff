@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived benchmark, please cite the accompanying ETAI 2027 paper."
+title: "CausalCellAgent: A Modular LLM-Assisted Agent with Causal Inference for Interpretable Driver-Gene Identification in Cell-State Transitions"
+authors:
+  - family-names: Lu
+    given-names: Haonan
+    email: luhn24@mails.jlu.edu.cn
+    affiliation: School of Artificial Intelligence, Jilin University, Changchun, China
+  - family-names: Li
+    given-names: Hao
+    email: lh25@mails.jlu.edu.cn
+    affiliation: School of Artificial Intelligence, Jilin University, Changchun, China
+  - family-names: Zhang
+    given-names: Shijie
+    email: shijie24@mails.jlu.edu.cn
+    affiliation: School of Artificial Intelligence, Jilin University, Changchun, China
+year: 2026
+version: "1.0.0"
+license: MIT
+keywords:
+  - large language model
+  - agent
+  - causal inference
+  - Perturb-seq
+  - single-cell
+  - driver genes

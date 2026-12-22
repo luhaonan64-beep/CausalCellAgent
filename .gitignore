@@ -1,0 +1,23 @@
+# Local model weights
+models/
+
+# Raw source data
+data/*.h5
+data/*.h5ad
+data/*.tsv.gz
+data/*.tar
+data/*.zip
+
+# Generated figure/result duplicates
+results/*_recomputed.csv
+figures/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

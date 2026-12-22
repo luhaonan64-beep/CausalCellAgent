@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="710" viewBox="0 0 1800 710" font-family="Times New Roman, Times, serif" fill="#172333">
+<title>CausalCellAgent: from perturbation evidence to a verified report</title>
+<rect width="1800" height="710" fill="white"/>
+<g id="inputs" transform="translate(0 0)">
+<rect x="10" y="10" width="252" height="690" rx="20" fill="white" stroke="#4968a1" stroke-width="2" stroke-dasharray="none"/>
+<text x="136" y="48" font-size="32" font-weight="700" text-anchor="middle" fill="#162331">Inputs</text>
+<rect x="23" y="66" width="226" height="176" rx="16" fill="#eef3fc" stroke="#4968a1" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="136" y="101" font-size="26" font-weight="700" text-anchor="middle" fill="#162331">Query</text>
+<text x="136" y="143" font-size="24" font-weight="400" text-anchor="middle" fill="#162331">Is Wdr82 a driver</text>
+<text x="136" y="175" font-size="24" font-weight="400" text-anchor="middle" fill="#162331">in HSC vs. GMP</text>
+<text x="136" y="207" font-size="24" font-weight="400" text-anchor="middle" fill="#162331">ex vivo?</text>
+<path d="M124 269h24M136 257v24" stroke="#8ba7d5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<rect x="23" y="297" width="226" height="389" rx="16" fill="#eef3fc" stroke="#4968a1" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="136" y="335" font-size="26" font-weight="700" text-anchor="middle" fill="#162331">Perturb-seq</text>
+<text x="136" y="366" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">GSE213511</text>
+<rect x="56" y="387" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="76" y="387" width="19" height="19" rx="0" fill="#4781b4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="96" y="387" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="116" y="387" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="136" y="387" width="19" height="19" rx="0" fill="#7aadd4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="156" y="387" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="176" y="387" width="19" height="19" rx="0" fill="#4781b4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="196" y="387" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="56" y="407" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="76" y="407" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="96" y="407" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="116" y="407" width="19" height="19" rx="0" fill="#4781b4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="136" y="407" width="19" height="19" rx="0" fill="#7aadd4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="156" y="407" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="176" y="407" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="196" y="407" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="56" y="427" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="76" y="427" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="96" y="427" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="116" y="427" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="136" y="427" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="156" y="427" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="176" y="427" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="196" y="427" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="56" y="447" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="76" y="447" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="96" y="447" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="116" y="447" width="19" height="19" rx="0" fill="#7aadd4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="136" y="447" width="19" height="19" rx="0" fill="#4781b4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="156" y="447" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="176" y="447" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="196" y="447" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="56" y="467" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="76" y="467" width="19" height="19" rx="0" fill="#4781b4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="96" y="467" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="116" y="467" width="19" height="19" rx="0" fill="#7aadd4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="136" y="467" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="156" y="467" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="176" y="467" width="19" height="19" rx="0" fill="#4781b4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="196" y="467" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="56" y="487" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="76" y="487" width="19" height="19" rx="0" fill="#4781b4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="96" y="487" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="116" y="487" width="19" height="19" rx="0" fill="#d8ebec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="136" y="487" width="19" height="19" rx="0" fill="#7aadd4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="156" y="487" width="19" height="19" rx="0" fill="#f8fcff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="176" y="487" width="19" height="19" rx="0" fill="#4781b4" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="196" y="487" width="19" height="19" rx="0" fill="#bfd6ec" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="136" y="537" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">KO and NTC cells</text>
+<circle cx="77" cy="609" r="5" fill="#648cc7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="144" cy="626" r="5" fill="#68b2aa" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="181" cy="588" r="5" fill="#b490c3" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="57" cy="582" r="5" fill="#648cc7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="131" cy="592" r="5" fill="#68b2aa" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="188" cy="571" r="5" fill="#b490c3" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="56" cy="594" r="5" fill="#648cc7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="118" cy="629" r="5" fill="#68b2aa" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="193" cy="584" r="5" fill="#b490c3" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="73" cy="576" r="5" fill="#648cc7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="119" cy="595" r="5" fill="#68b2aa" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="191" cy="556" r="5" fill="#b490c3" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="92" cy="605" r="5" fill="#648cc7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="137" cy="596" r="5" fill="#68b2aa" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="189" cy="566" r="5" fill="#b490c3" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="95" cy="609" r="5" fill="#648cc7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="155" cy="606" r="5" fill="#68b2aa" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="193" cy="571" r="5" fill="#b490c3" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="82" cy="609" r="5" fill="#648cc7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="156" cy="601" r="5" fill="#68b2aa" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="201" cy="561" r="5" fill="#b490c3" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="69" cy="605" r="5" fill="#648cc7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="136" cy="591" r="5" fill="#68b2aa" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="200" cy="560" r="5" fill="#b490c3" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="67" cy="577" r="5" fill="#648cc7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="116" cy="619" r="5" fill="#68b2aa" stroke="#364b60" stroke-width="1.7"/>
+<text x="136" y="663" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">Cell-state labels</text>
+</g>
+<g id="tools" transform="translate(0 0)">
+<rect x="286" y="10" width="1180" height="86" rx="7" fill="#e5f1db" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="682" y="30" width="32" height="22" rx="2" fill="none" stroke="#364b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M692 30v-6h12v6M683 40h30m-15-2v6" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="891" y="52" font-size="30" font-weight="700" text-anchor="middle" fill="#162331">Tools and data sources</text>
+<text x="876" y="82" font-size="23" font-weight="400" text-anchor="middle" fill="#162331">Scanpy      •      statsmodels      •      MyGene.info      •      Qwen2.5-1.5B-Instruct</text>
+</g>
+<g id="records" transform="translate(0 0)">
+<rect x="286" y="614" width="1180" height="86" rx="7" fill="#daeeeb" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<path d="M743 638v19c0 9 32 9 32 0v-19M743 648c0 9 32 9 32 0" stroke="#364b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="#c5dfde" stroke-dasharray="none"/>
+<ellipse cx="759" cy="638" rx="16" ry="6" fill="white" stroke="#364b60" stroke-width="2"/>
+<text x="904" y="652" font-size="29" font-weight="700" text-anchor="middle" fill="#162331">Audit trail (CSV)</text>
+<text x="876" y="685" font-size="23" font-weight="400" text-anchor="middle" fill="#162331">Prompts      •      Model outputs      •      Evidence tables      •      Guardian decisions</text>
+</g>
+<g transform="translate(581 100) rotate(90)">
+<path d="M0 0H73" stroke="#90a7a8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M83 0l-12 -7v14Z" stroke="#90a7a8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#90a7a8" stroke-dasharray="none"/>
+</g>
+<g transform="translate(823 100) rotate(90)">
+<path d="M0 0H73" stroke="#90a7a8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M83 0l-12 -7v14Z" stroke="#90a7a8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#90a7a8" stroke-dasharray="none"/>
+</g>
+<g transform="translate(1065 100) rotate(90)">
+<path d="M0 0H73" stroke="#90a7a8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M83 0l-12 -7v14Z" stroke="#90a7a8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#90a7a8" stroke-dasharray="none"/>
+</g>
+<g transform="translate(1358 100) rotate(90)">
+<path d="M0 0H20" stroke="#90a7a8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M30 0l-12 -7v14Z" stroke="#90a7a8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#90a7a8" stroke-dasharray="none"/>
+</g>
+<g transform="translate(823 518) rotate(90)">
+<path d="M0 0H78" stroke="#96acab" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M88 0l-12 -7v14Z" stroke="#96acab" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#96acab" stroke-dasharray="none"/>
+</g>
+<g transform="translate(1065 518) rotate(90)">
+<path d="M0 0H78" stroke="#96acab" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M88 0l-12 -7v14Z" stroke="#96acab" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#96acab" stroke-dasharray="none"/>
+</g>
+<g transform="translate(1358 593) rotate(90)">
+<path d="M0 0H7" stroke="#96acab" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M17 0l-12 -7v14Z" stroke="#96acab" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#96acab" stroke-dasharray="none"/>
+</g>
+<g transform="translate(265 355) rotate(0)">
+<path d="M0 0H16" stroke="#617e90" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M26 0l-12 -7v14Z" stroke="#617e90" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#617e90" stroke-dasharray="none"/>
+</g>
+<g transform="translate(460 355) rotate(0)">
+<path d="M0 0H20" stroke="#617e90" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M30 0l-12 -7v14Z" stroke="#617e90" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#617e90" stroke-dasharray="none"/>
+</g>
+<g transform="translate(676 355) rotate(0)">
+<path d="M0 0H20" stroke="#617e90" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M30 0l-12 -7v14Z" stroke="#617e90" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#617e90" stroke-dasharray="none"/>
+</g>
+<g transform="translate(944 355) rotate(0)">
+<path d="M0 0H18" stroke="#617e90" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M28 0l-12 -7v14Z" stroke="#617e90" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#617e90" stroke-dasharray="none"/>
+</g>
+<g id="Planner" transform="translate(294 197)">
+<rect x="0" y="0" width="162" height="316" rx="13" fill="#edf2f9" stroke="#5677a5" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1 46V13Q1 1 13 1H149Q161 1 161 13V46Z" stroke="#a8bfdf" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#a8bfdf" stroke-dasharray="none"/>
+<path d="M0 46H162" stroke="#5677a5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="81.0" y="31" font-size="23" font-weight="700" text-anchor="middle" fill="#162331">Planner</text>
+<text x="81.0" y="203" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">Define the</text>
+<text x="81.0" y="232" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">evidence plan</text>
+<text x="81.0" y="261" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">for each gene</text>
+<text x="81.0" y="290" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">and context</text>
+<rect x="45" y="71" width="73" height="80" rx="6" fill="white" stroke="#364b60" stroke-width="2" stroke-dasharray="none"/>
+<rect x="65" y="64" width="33" height="14" rx="4" fill="#c6d7f0" stroke="#364b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M55 94l4 4 8-9M76 94h30" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M55 114l4 4 8-9M76 114h30" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M55 134l4 4 8-9M76 134h30" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+</g>
+<g id="Tool-Executor" transform="translate(494 197)">
+<rect x="0" y="0" width="178" height="316" rx="13" fill="#e5f5f2" stroke="#378c89" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1 46V13Q1 1 13 1H165Q177 1 177 13V46Z" stroke="#8acbc3" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#8acbc3" stroke-dasharray="none"/>
+<path d="M0 46H178" stroke="#378c89" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="89.0" y="31" font-size="23" font-weight="700" text-anchor="middle" fill="#162331">Tool Executor</text>
+<text x="89.0" y="203" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">Retrieve KO and</text>
+<text x="89.0" y="232" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">NTC profiles,</text>
+<text x="89.0" y="261" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">gene summaries</text>
+<text x="89.0" y="290" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">and GO terms</text>
+<path d="M32 85v17c0 14 61 14 61 0v-17" stroke="#364b60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#a3d8d1" stroke-dasharray="none"/>
+<path d="M32 103v17c0 14 61 14 61 0v-17" stroke="#364b60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#a3d8d1" stroke-dasharray="none"/>
+<path d="M32 121v17c0 14 61 14 61 0v-17" stroke="#364b60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#a3d8d1" stroke-dasharray="none"/>
+<ellipse cx="62.5" cy="85" rx="30.5" ry="10" fill="white" stroke="#364b60" stroke-width="2"/>
+<circle cx="112" cy="111" r="23" fill="#fff" stroke="#364b60" stroke-width="1.7"/>
+<path d="M129 128l18 18" stroke="#364b60" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M102 110l7 7 13-15" stroke="#378c89" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+</g>
+<g id="Causal-Analyst" transform="translate(710 197)">
+<rect x="0" y="0" width="230" height="316" rx="13" fill="#fff0e4" stroke="#c47849" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1 46V13Q1 1 13 1H217Q229 1 229 13V46Z" stroke="#f5b584" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#f5b584" stroke-dasharray="none"/>
+<path d="M0 46H230" stroke="#c47849" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="115.0" y="31" font-size="23" font-weight="700" text-anchor="middle" fill="#162331">Causal Analyst</text>
+<text x="115.0" y="203" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">Fit covariate-adjusted</text>
+<text x="115.0" y="232" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">logistic regression</text>
+<text x="115.0" y="261" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">Estimate logOR,</text>
+<text x="115.0" y="290" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">95% CI and FDR</text>
+<path d="M115 62v94" stroke="#977658" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 5"/>
+<path d="M48 76h62m0 -5v10M48 71v10" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<circle cx="79" cy="76" r="6" fill="#e58f53" stroke="#364b60" stroke-width="1.7"/>
+<path d="M91 100h78m0 -5v10M91 95v10" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<circle cx="130" cy="100" r="6" fill="#e58f53" stroke="#364b60" stroke-width="1.7"/>
+<path d="M73 124h50m0 -5v10M73 119v10" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<circle cx="98" cy="124" r="6" fill="#e58f53" stroke="#364b60" stroke-width="1.7"/>
+<path d="M128 148h60m0 -5v10M128 143v10" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<circle cx="158" cy="148" r="6" fill="#e58f53" stroke="#364b60" stroke-width="1.7"/>
+</g>
+<g id="Evidence-Graph" transform="translate(976 197)">
+<rect x="0" y="0" width="178" height="316" rx="13" fill="#f5edf8" stroke="#9071a4" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1 46V13Q1 1 13 1H165Q177 1 177 13V46Z" stroke="#cdb2dc" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#cdb2dc" stroke-dasharray="none"/>
+<path d="M0 46H178" stroke="#9071a4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="89.0" y="31" font-size="23" font-weight="700" text-anchor="middle" fill="#162331">Evidence Graph</text>
+<text x="89.0" y="203" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">Link gene, KO,</text>
+<text x="89.0" y="232" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">context and</text>
+<text x="89.0" y="261" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">cell state to</text>
+<text x="89.0" y="290" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">effect estimates</text>
+<path d="M42 83L90 110 136 78M90 110l46 32M90 110l-49 32" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<circle cx="42" cy="83" r="13" fill="#ceb4dc" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="136" cy="78" r="13" fill="#f4bc8e" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="90" cy="110" r="13" fill="#ae88c7" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="136" cy="142" r="13" fill="#88c8bf" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="41" cy="142" r="13" fill="white" stroke="#364b60" stroke-width="1.7"/>
+</g>
+<path d="M1157 322h24V232h55" stroke="#364b60" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<g transform="translate(1223 232) rotate(0)">
+<path d="M0 0H14" stroke="#364b60" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M24 0l-12 -7v14Z" stroke="#364b60" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#364b60" stroke-dasharray="none"/>
+</g>
+<path d="M1157 387h24v98h50" stroke="#364b60" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<g transform="translate(1223 485) rotate(0)">
+<path d="M0 0H14" stroke="#364b60" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M24 0l-12 -7v14Z" stroke="#364b60" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#364b60" stroke-dasharray="none"/>
+</g>
+<text x="1214" y="472" font-size="21" font-weight="700" text-anchor="middle" fill="#162331">FDR</text>
+<g id="LLM-Reasoner" transform="translate(1250 135)">
+<rect x="0" y="0" width="216" height="210" rx="13" fill="#edf2f9" stroke="#5677a5" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1 46V13Q1 1 13 1H203Q215 1 215 13V46Z" stroke="#a8bfdf" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#a8bfdf" stroke-dasharray="none"/>
+<path d="M0 46H216" stroke="#5677a5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="108.0" y="31" font-size="23" font-weight="700" text-anchor="middle" fill="#162331">LLM Reasoner</text>
+<text x="108.0" y="126" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">Predict driver or</text>
+<text x="108.0" y="155" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">non-driver from</text>
+<text x="108.0" y="184" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">the evidence</text>
+<rect x="73" y="60" width="70" height="31" rx="7" fill="white" stroke="#364b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M87 91l-5 10 19-10" stroke="#364b60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="white" stroke-dasharray="none"/>
+<circle cx="92" cy="76" r="2.7" fill="#364b60" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="108" cy="76" r="2.7" fill="#364b60" stroke="#364b60" stroke-width="1.7"/>
+<circle cx="124" cy="76" r="2.7" fill="#364b60" stroke="#364b60" stroke-width="1.7"/>
+</g>
+<g transform="translate(1358 349) rotate(90)">
+<path d="M0 0H29" stroke="#617e90" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M39 0l-12 -7v14Z" stroke="#617e90" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#617e90" stroke-dasharray="none"/>
+</g>
+<text x="1372" y="375" font-size="21" font-weight="700" text-anchor="start" fill="#162331">Label</text>
+<g id="Guardian" transform="translate(1250 393)">
+<rect x="0" y="0" width="216" height="196" rx="13" fill="#fff7df" stroke="#b28a2d" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1 46V13Q1 1 13 1H203Q215 1 215 13V46Z" stroke="#f1ce76" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#f1ce76" stroke-dasharray="none"/>
+<path d="M0 46H216" stroke="#b28a2d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="108.0" y="31" font-size="23" font-weight="700" text-anchor="middle" fill="#162331">Guardian</text>
+<text x="108.0" y="141" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">Check the label</text>
+<text x="108.0" y="170" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">against the FDR rule</text>
+<path d="M108 57l-27 9q0 35 27 46 27-11 27-46Z" stroke="#364b60" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="#fff" stroke-dasharray="none"/>
+<path d="M96 82l9 9 16-19" stroke="#388171" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+</g>
+<g id="output" transform="translate(0 0)">
+<rect x="1490" y="10" width="300" height="690" rx="20" fill="white" stroke="#364b60" stroke-width="2" stroke-dasharray="none"/>
+<text x="1640" y="48" font-size="32" font-weight="700" text-anchor="middle" fill="#162331">Output</text>
+<rect x="1504" y="66" width="272" height="620" rx="15" fill="#f1f4f7" stroke="#4968a1" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="1640" y="106" font-size="28" font-weight="700" text-anchor="middle" fill="#162331">Writer</text>
+<path d="M1602 126h55l22 22v65h-77Z M1657 126v22h22" stroke="#364b60" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="white" stroke-dasharray="none"/>
+<path d="M1614 146h29m-29 12h51m-51 12h40" stroke="#354a60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<rect x="1615" y="189" width="8" height="13" rx="0" fill="#779bc2" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="1628" y="179" width="8" height="23" rx="0" fill="#779bc2" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="1641" y="184" width="8" height="18" rx="0" fill="#779bc2" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="1675" cy="198" r="19" fill="#a8d6c7" stroke="#364b60" stroke-width="1.7"/>
+<path d="M1665 198l7 7 13-15" stroke="#364b60" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="1640" y="249" font-size="26" font-weight="700" text-anchor="middle" fill="#162331">Structured report</text>
+<path d="M1522 266h236" stroke="#99afbe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="1640" y="301" font-size="25" font-weight="700" text-anchor="middle" fill="#162331">Wdr82 · ex vivo</text>
+<text x="1640" y="333" font-size="23" font-weight="400" text-anchor="middle" fill="#162331">HSC vs. GMP</text>
+<text x="1518" y="378" font-size="21" font-weight="400" text-anchor="start" fill="#162331">logOR</text>
+<text x="1762" y="378" font-size="21" font-weight="700" text-anchor="end" fill="#162331">−2.85</text>
+<text x="1518" y="417" font-size="21" font-weight="400" text-anchor="start" fill="#162331">95% CI</text>
+<text x="1762" y="417" font-size="21" font-weight="700" text-anchor="end" fill="#162331">[−3.41, −2.29]</text>
+<text x="1518" y="456" font-size="21" font-weight="400" text-anchor="start" fill="#162331">FDR</text>
+<text x="1762" y="456" font-size="21" font-weight="700" text-anchor="end" fill="#162331">5.4e-22</text>
+<text x="1518" y="495" font-size="21" font-weight="400" text-anchor="start" fill="#162331">KO / NTC</text>
+<text x="1762" y="495" font-size="21" font-weight="700" text-anchor="end" fill="#162331">0.167 / 0.825</text>
+<text x="1518" y="534" font-size="21" font-weight="400" text-anchor="start" fill="#162331">LLM label</text>
+<text x="1762" y="534" font-size="21" font-weight="700" text-anchor="end" fill="#162331">Driver</text>
+<text x="1518" y="573" font-size="21" font-weight="400" text-anchor="start" fill="#162331">Guardian</text>
+<text x="1762" y="573" font-size="21" font-weight="700" text-anchor="end" fill="#162331">Consistent</text>
+<path d="M1522 593h236" stroke="#99afbe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<text x="1640" y="624" font-size="22" font-weight="400" text-anchor="middle" fill="#162331">Conclusion</text>
+<text x="1640" y="660" font-size="27" font-weight="700" text-anchor="middle" fill="#20675b">Strong driver</text>
+</g>
+<path d="M1469 485h5" stroke="#364b60" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<g transform="translate(1470 485) rotate(0)">
+<path d="M0 0H7" stroke="#364b60" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="none"/>
+<path d="M17 0l-12 -7v14Z" stroke="#364b60" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#364b60" stroke-dasharray="none"/>
+</g>
+</svg>
