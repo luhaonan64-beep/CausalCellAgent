@@ -144,16 +144,6 @@ python src/make_figures.py
 - The benchmark is a pilot; prospective validation in independent perturbation cohorts is future work.
 - Causal claims are restricted to the assay and cell-state definitions used here; off-target effects, guide efficiency, and state annotation noise may affect the labels.
 
-## Citation
-
-If you use this repository, please cite the accompanying paper:
-
-```text
-Haonan Lu, Hao Li, and Shijie Zhang.
-"CausalCellAgent: A Modular LLM-Assisted Agent with Causal Inference for
-Interpretable Driver-Gene Identification in Cell-State Transitions."
-ETAI 2027.
-```
 
 ## License
 
