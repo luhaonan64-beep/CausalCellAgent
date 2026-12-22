@@ -7,6 +7,7 @@ School of Artificial Intelligence, Jilin University, Changchun, China
 
 - Corresponding author: Haonan Lu (`luhn24@mails.jlu.edu.cn`)
 - Other authors: Hao Li (`lh25@mails.jlu.edu.cn`), Shijie Zhang (`shijie24@mails.jlu.edu.cn`)
+- Code: https://github.com/luhaonan64-beep/CausalCellAgent
 
 This repository contains the benchmark, prompts, model code, result tables, figures, and paper source for the CausalCellAgent pilot study.
 
@@ -133,7 +134,7 @@ python src/make_figures.py
 
 - Original data: GSE213511 (GEO) and the associated Zenodo record.
 - Derived benchmark tables, predictions, and metrics are included in this repository.
-- The paper PDF and LaTeX source are in `paper/`.
+- The paper PDF and LaTeX source are in `paper/`. The paper links to this repository at https://github.com/luhaonan64-beep/CausalCellAgent.
 - Raw expression H5 files and the local Qwen model weights are not included.
 
 ## Important interpretation notes
