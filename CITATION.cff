@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or the derived benchmark, please cite the accompanying ETAI 2027 paper."
-title: "CausalCellAgent: A Modular LLM-Assisted Agent with Causal Inference for Interpretable Driver-Gene Identification in Cell-State Transitions"
+title: "CausalCellAgent: A Modular LLM-Assisted Agent for Auditable Causal Evidence Reasoning in Cell-State Transitions"
 authors:
   - family-names: Lu
     given-names: Haonan
